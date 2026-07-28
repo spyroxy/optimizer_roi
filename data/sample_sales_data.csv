@@ -1,0 +1,13 @@
+Date,SKU,Channel,Base_Price,Discount_Pct,Volume_Sold,Unit_Cost
+2023-01-01,gadjah kopi tubruk asli 138g,Modern Trade,21900,0,1000,15000
+2023-01-02,gadjah kopi tubruk asli 138g,Modern Trade,21900,5,1150,15000
+2023-01-03,gadjah kopi tubruk asli 138g,Modern Trade,21900,10,1350,15000
+2023-01-04,gadjah kopi tubruk asli 138g,Modern Trade,21900,15,1600,15000
+2023-01-05,gadjah kopi tubruk asli 138g,Modern Trade,21900,20,1950,15000
+2023-01-06,gadjah kopi tubruk asli 138g,Modern Trade,21900,25,2400,15000
+2023-01-01,SKU_B,General Trade,8000,0,2000,5000
+2023-01-02,SKU_B,General Trade,8000,5,2100,5000
+2023-01-03,SKU_B,General Trade,8000,10,2300,5000
+2023-01-04,SKU_B,General Trade,8000,15,2550,5000
+2023-01-05,SKU_B,General Trade,8000,20,2900,5000
+2023-01-06,SKU_B,General Trade,8000,25,3300,5000
